@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fafafa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:350px;
+}
+
+.login-box{
+    background:white;
+    border:1px solid #dbdbdb;
+    padding:40px;
+    text-align:center;
+}
+
+.login-box h1{
+    font-size:45px;
+    margin-bottom:30px;
+    font-family:cursive;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:8px;
+    border:1px solid #dbdbdb;
+    border-radius:3px;
+    background:#fafafa;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#0095f6;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#0077cc;
+}
+
+.divider{
+    margin:20px 0;
+    position:relative;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    width:40%;
+    height:1px;
+    background:#ccc;
+}
+
+.divider::before{
+    left:0;
+}
+
+.divider::after{
+    right:0;
+}
+
+.facebook-login{
+    text-decoration:none;
+    color:#385185;
+    font-weight:bold;
+    display:block;
+    margin-bottom:15px;
+}
+
+.forgot{
+    text-decoration:none;
+    color:#00376b;
+    font-size:14px;
+}
+
+.signup-box{
+    background:white;
+    border:1px solid #dbdbdb;
+    margin-top:10px;
+    padding:20px;
+    text-align:center;
+}
+
+.signup-box a{
+    text-decoration:none;
+    color:#0095f6;
+    font-weight:bold;
+}
